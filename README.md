@@ -25,6 +25,8 @@ Leppäranta, M. and Manninen, T. (1988). *The brine and gas content of sea ice w
 
 Pustogvar, V. and Kulyakhtin, S. (2016). *Sea ice density determination using hydrostatic weighing*. Cold Regions Science and Technology, 131, 15–24. https://doi.org/10.1016/j.coldregions.2016.09.001
 
+Taelman, C., Landy, J. C., Mallett, R. D. C., and Itkin, P. (2026). *Empirical evidence of overestimated Ku-band sea ice radar freeboards in satellite altimetry*. The Cryosphere, 20, 6181–6219. https://doi.org/10.5194/tc-20-6181-2026
+
 *CIRFA Cruise 2022, 22 April–9 May 2022, RV Kronprins Haakon, IMR cruise ID 2022704: Cruise report*. Sections 2.1, 2.3 and 2.7. The report is an external source, not a processing input; transcribed metadata are included in `metadata/core_metadata.csv`.
 
 ## Sea-ice property profile overview
@@ -48,3 +50,9 @@ Temperature profiles distinguish:
 ![Density overview](figures/profiles/Overview_density.png)
 
 [Detailed six-panel profiles for individual ice cores](figures/profiles/individual/) are also available, including relative brine and gas volumes and calculated in-situ densities.
+
+## License
+
+The scientific data are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+The MATLAB processing scripts are licensed under the [MIT License](https://opensource.org/license/mit).
