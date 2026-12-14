@@ -140,6 +140,12 @@ end
 ncwriteatt(ncFile,'/','title',titleText);
 ncwriteatt(ncFile,'/','data_product',product);
 ncwriteatt(ncFile,'/','project','CIRFA22');
+ncwriteatt(ncFile,'/','geospatial_lat_min',min(A.lat_degN));
+ncwriteatt(ncFile,'/','geospatial_lat_max',max(A.lat_degN));
+ncwriteatt(ncFile,'/','geospatial_lon_min',min(A.lon_degE));
+ncwriteatt(ncFile,'/','geospatial_lon_max',max(A.lon_degE));
+ncwriteatt(ncFile,'/','geospatial_lat_units','degrees_north');
+ncwriteatt(ncFile,'/','geospatial_lon_units','degrees_east');
 ncwriteatt(ncFile,'/','source', ...
     'CIRFA22 expedition, RV Kronprins Haakon, April-May 2022');
 
