@@ -1,6 +1,6 @@
 # CIRFA22 Arctic Sea-Ice Temperature, Salinity and Density Dataset
 
-**Authors:** Dmitry V. Divine, Janina Osanen, Evgenii Salganik, Polona Itkin, Jack C. Landy, Johannes Lohse, Catherine Taelman, Mats A. Granskog, Christian Zoelly.
+**Authors:** Janina Osanen, Evgenii Salganik, Polona Itkin, Jack C. Landy, Johannes Lohse, Dmitry V. Divine, Catherine Taelman, Mats A. Granskog, Christian Zoelly.
 
 ## Overview
 
