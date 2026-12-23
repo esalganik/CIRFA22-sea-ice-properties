@@ -1,6 +1,6 @@
 # CIRFA22 Arctic Sea-Ice Temperature, Salinity and Density Dataset
 
-**Authors:** Janina Osanen, Evgenii Salganik, Polona Itkin, Jack C. Landy, Johannes Lohse, Dmitry V. Divine, Catherine Taelman, Mats A. Granskog, Christian Zoelly.
+**Authors:** Janina Osanen, Evgenii Salganik, Polona Itkin, Jack C. Landy, Johannes Lohse, Dmitry V. Divine, Catherine Taelman, Mats A. Granskog, Christian Zoelly, Eduard Khachatrian, Martina Idžanović, Edel Rikardsen, Marina Durán Moro, Wenkai Guo.
 
 ## Overview
 
@@ -30,7 +30,7 @@ Pustogvar, V. and Kulyakhtin, S. (2016). *Sea ice density determination using hy
 
 Taelman, C., Landy, J. C., Mallett, R. D. C., and Itkin, P. (2026). *Empirical evidence of overestimated Ku-band sea ice radar freeboards in satellite altimetry*. The Cryosphere, 20, 6181–6219. https://doi.org/10.5194/tc-20-6181-2026
 
-*CIRFA Cruise 2022, 22 April–9 May 2022, RV Kronprins Haakon, IMR cruise ID 2022704: Cruise report*. Sections 1.1, 2.1, 2.3 and 2.7. The report is an external source, not a processing input; transcribed metadata are included in `metadata/core_metadata.csv`.
+*CIRFA Cruise 2022, 22 April–9 May 2022, RV Kronprins Haakon, IMR cruise ID 2022704: Cruise report*. Sections 1.1, 2.1, 2.3 and 2.7. The report is an external source, not a processing input; transcribed metadata are included in `metadata/core_metadata.csv`. https://doi.org/10.5281/zenodo.7314066
 
 ## Sea-ice property profile overview
 
@@ -53,6 +53,10 @@ Temperature profiles distinguish:
 ![Density overview](figures/profiles/Overview_density.png)
 
 [Detailed six-panel profiles for individual ice cores](figures/profiles/individual/) are also available, including relative brine and gas volumes and calculated in-situ densities.
+
+## Data and software availability
+
+The scientific dataset is intended for publication through the Norwegian Polar Data Centre (NPDC). The reproducible processing workflow is archived through Zenodo.
 
 ## License
 

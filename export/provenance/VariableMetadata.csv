@@ -1,0 +1,96 @@
+variable,units,description,type
+buoy,,SIMBA identifier.,text
+buoy_index,1,1-based index in A01_CIRFA_SIMBA.m and generated CIRFA_SIMBA_export.mat; 0 means no paired buoy.,numeric
+complete_predictors,1,"1 if candidate ice thickness, snow depth and section-matched temperature are finite; not a scientific acceptance flag.",numeric
+core,,Original site/buoy-based identifier used to join products.,text
+core_id,1,Stable CIRFA-only core ID (1 to 11); use dataset + core when merging.,numeric
+dataset,,Campaign identifier CIRFA22.,text
+date,,"Core collection calendar date, ISO 8601; not a fabricated midnight timestamp.",text
+density_calibration_temperature_C,degree_C,Calibration temperature printed with paraffin density in compact sheets; used as a proxy for weighing temperature pending confirmation.,numeric
+density_file,,Input workbook or raw SIMBA CSV filename (density file).,text
+density_first_row,1,Inclusive Excel row index (density first row); temperature rows 0 for no dedicated profile.,numeric
+density_lab_kgm3,kg m-3,Laboratory density converted from g cm-3; core table is arithmetic mean of all recorded density sections.,numeric
+density_last_row,1,Inclusive Excel row index (density last row); temperature rows 0 for no dedicated profile.,numeric
+density_profile_end_m,m,Maximum recorded section bottom depth; not necessarily field ice thickness or recovered core length.,numeric
+density_sheet,,Source workbook sheet or SIMBA MAT export (density sheet).,text
+density_time_utc,,"Time of density-core extraction from workbook, UTC when given; blank when unknown.",text
+depth_bottom_m,m,"Density section depth bottom m, positive down from ice surface, recorded depths not rescaled.",numeric
+depth_m,m,"Native temperature depth below ice surface, positive down; SIMBA depth = ice surface chain coordinate minus sensor coordinate.",numeric
+depth_mid_m,m,"Density section depth mid m, positive down from ice surface, recorded depths not rescaled.",numeric
+depth_top_m,m,"Density section depth top m, positive down from ice surface, recorded depths not rescaled.",numeric
+freeboard_m,m,Measured ice freeboard from density worksheet or deployment card; not SIMBA chain coordinate.,numeric
+geometry_basis,,"Measured, delayed SIMBA interface estimate, or missing; check snow_source separately.",text
+geometry_source,,"Workbook cell(s), report or limitation supporting geometry source.",text
+hours_since_reference,h,Elapsed hours since reported deployment or conservative first-retained reference (hours since reference).,numeric
+ice_age,,"FYI, SYI, MYI, or unresolved SYI/MYI from workbook labels/notes; discrepancies in notes.",text
+ice_bottom_chain_m,m,"Ice/water interface on original chain coordinate (negative down), not physical draft.",numeric
+ice_draft_m,m,Measured draft from density worksheet or card thickness minus measured freeboard.,numeric
+ice_environment,,Fast ice or drifting ice; report and workbook.,text
+ice_surface_chain_m,m,"Snow/ice interface on original chain coordinate (negative down), not physical freeboard.",numeric
+ice_thickness_m,m,"Candidate modeling ice thickness; field value preferred, FMI0705 uses delayed SIMBA interfaces, missing otherwise.",numeric
+ice_thickness_measured_m,m,Field thickness from density-core worksheet or deployment card; missing when no value supplied.,numeric
+ice_type,,"Reported morphology: level, heavily deformed, or unspecified (not assumed level).",text
+lat_degN,degree_north,Site or buoy-deployment latitude from cruise-report tables.,numeric
+location_source,,Report table and page supporting site coordinates and date.,text
+lon_degE,degree_east,Site or buoy-deployment longitude; negative is west.,numeric
+mean_temperature_C,degree_C,Arithmetic mean of finite thermistors strictly between manual ice interfaces for this SIMBA profile.,numeric
+n_density_sections,1,Count of finite measurements or matches (n density sections).,numeric
+n_ice_sensors,1,Count of finite measurements or matches (n ice sensors).,numeric
+n_matched_temperature_sections,1,Count of finite measurements or matches (n matched temperature sections).,numeric
+n_salinity_sections,1,Count of finite measurements or matches (n salinity sections).,numeric
+n_temperature_points,1,Count of finite measurements or matches (n temperature points).,numeric
+notes,,"Core-specific source discrepancies, missing values and review issues; no silent corrections.",text
+profile,1,1-based retained profile index in original MATLAB export (profile).,numeric
+report_site_thickness_m,m,"Site thickness from cruise report Table 2.1.1, not substituted for density-hole thickness.",numeric
+salinity,1,Practical salinity measured on density section; core table is arithmetic mean of all available sections.,numeric
+salinity_column,,Excel column containing salinity measured on density sections (J or F).,text
+section_below_measured_ice,1,"1 if section bottom exceeds field ice thickness, 0 otherwise, missing if no field value; review flag only.",numeric
+section_below_simba_ice,1,"1 if section bottom exceeds selected SIMBA interface thickness, 0 otherwise, missing if not paired to a SIMBA; review flag only.",numeric
+section_overlap,1,1 if the recorded section overlaps another section in same core by more than 1e-9 m; 0 otherwise.,numeric
+selected,1,1 identifies first profile satisfying 24-hour delay; 0 otherwise.,numeric
+simba_chain_coordinate_m,m,"Original SIMBA thermistor chain coordinate, negative downward from chain top.",numeric
+simba_delay_hours,h,Elapsed hours since reported deployment or conservative first-retained reference (simba delay hours).,numeric
+simba_first_retained_time_utc,,First retained in-ice profile timestamp in original SIMBA processing.,text
+simba_ice_bottom_chain_m,m,"Ice/water interface on original chain coordinate (negative down), not physical draft.",numeric
+simba_ice_surface_chain_m,m,"Snow/ice interface on original chain coordinate (negative down), not physical freeboard.",numeric
+simba_ice_thickness_m,m,"Selected SIMBA ice thickness, snow/ice minus ice/water interface.",numeric
+simba_profile_index,1,1-based retained profile index in original MATLAB export (simba profile index).,numeric
+simba_raw_file,,CSV containing the original SIMBA mode-10 SendTime and thermistor values.,text
+simba_reference_basis,,Basis of the 24-hour delay; exact deployment time is not inferred from a missing time.,text
+simba_reference_time_utc,,UTC deployment time if known; otherwise first retained post-deployment profile.,text
+simba_sensor_index_0based,1,Zero-based sensor index T0 to T239 from raw SIMBA CSV; missing for temperature core.,numeric
+simba_snow_surface_chain_m,m,Air/snow interface on original chain coordinate (negative down).,numeric
+simba_snow_thickness_m,m,"Selected SIMBA snow thickness, air/snow minus snow/ice interface.",numeric
+site_time_utc,,"Cruise-report site/deployment time UTC, if reported; not necessarily the core extraction time.",text
+snow_density_sheet_m,m,"Original snow depth from Density Core B10, including unresolved conflicting values.",numeric
+snow_report_m,m,"Nearby report snow-pit depth (Site 8 or Site 10), not substituted for core-hole snow.",numeric
+snow_salinity_sheet_m,m,Conflicting Site 8 snow depth from Salinity Core B14; otherwise missing.,numeric
+snow_source,,"Workbook cell(s), report or limitation supporting snow source.",text
+snow_surface_chain_m,m,Air/snow interface on original chain coordinate (negative down).,numeric
+snow_thickness_m,m,"Candidate modeling snow thickness; measured value preferred, FMI0705 uses delayed SIMBA interfaces, missing otherwise.",numeric
+snow_thickness_measured_m,m,"Field snow depth from density sheet, card or nearby temperature hole (Site 10); unresolved conflicts missing.",numeric
+source_file,,Input workbook or raw SIMBA CSV filename (source file).,text
+source_row,1,Original Excel row; missing for SIMBA sensors.,numeric
+source_sheet,,Source workbook sheet or SIMBA MAT export (source sheet).,text
+temperature_C,degree_C,Native point temperature in TemperatureProfiles; interpolated section-midpoint temperature in SectionData; arithmetic mean of finite matched sections in CoreData.,numeric
+temperature_core_snow_m,m,Snow depth at the separate temperature core from Temperature Core E17.,numeric
+temperature_core_thickness_m,m,Thickness of the separate temperature core from Temperature Core E16.,numeric
+temperature_first_row,1,Inclusive Excel row index (temperature first row); temperature rows 0 for no dedicated profile.,numeric
+temperature_lab_C,degree_C,Reported technical laboratory temperature in standard sheets; paraffin calibration temperature used as proxy in compact sheets.,numeric
+temperature_last_row,1,Inclusive Excel row index (temperature last row); temperature rows 0 for no dedicated profile.,numeric
+temperature_match_status,,"Interpolated inside native temperature range, outside observed depth range, or no temperature.",text
+temperature_profile_mean_C,degree_C,Arithmetic mean of all native temperature observations in the selected ice-only profile.,numeric
+temperature_sheet,,Source workbook sheet or SIMBA MAT export (temperature sheet).,text
+temperature_source,,"Dedicated nearby temperature core, delayed SIMBA profile, or missing.",text
+temperature_time_utc,,Time of separate temperature-core measurement or selected SIMBA SendTime in UTC.,text
+time_utc,,"Original mode-10 SIMBA SendTime UTC, ISO 8601.",text
+file,,Original density workbook filename.,text
+brine_volume,1,Relative brine volume from legacy SUDARCO/Svalbard equations; values outside 0–0.4 omitted.,numeric
+gas_volume_lab,1,Gas volume fraction at recorded laboratory weighing temperature.,numeric
+gas_volume_connected,1,In-situ gas volume fraction assuming connected pores.,numeric
+gas_volume_disconnected,1,In-situ gas volume fraction assuming disconnected pores.,numeric
+density_insitu_connected_kgm3,kg m-3,Density corrected to in-situ temperature assuming connected pores.,numeric
+density_insitu_disconnected_kgm3,kg m-3,Density corrected to in-situ temperature assuming disconnected pores.,numeric
+derived_inputs_available,,"True where measured density, salinity, matched temperature and weighing temperature all exist.",numeric
+n_sections_derived,,"Number of sections meeting legacy complete-input criterion, not necessarily every derived variable finite.",numeric
+temperature_lab_source,,Reported weighing temperature or calibration-derived proxy; missing if unavailable.,text
